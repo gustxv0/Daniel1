@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador DR Consórcios</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <main>
+        <div class="content-container">
+            <h1 class="main-title">Simulador DR Consórcios</h1>
+            <p class="subtitle">Faça sua simulação e veja quanto você pode economizar</p>
+
+            <div class="simulation-card">
+                <h2 class="card-title">Selecione o Tipo de Bem e os Detalhes</h2>
+                
+                <div class="form-group selection-group">
+                    <label>Tipo de Simulação:</label>
+                    <div class="button-group">
+                        <button class="type-button active" data-type="imobiliario">Imobiliário</button>
+                        <button class="type-button" data-type="automovel">Automóvel</button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="valorDesejado">Valor do Bem Desejado</label>
+                    <div class="input-with-label">
+                        <span class="currency-prefix">R$</span>
+                        <input type="text" id="valorDesejado" value="120000" placeholder="0,00">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tempoFinanciamento">Prazo Desejado (meses)</label>
+                    <div class="input-with-suffix">
+                        <input type="number" id="tempoFinanciamento" value="60" placeholder="0">
+                        <span class="suffix">meses</span>
+                    </div>
+                </div>
+
+                <button class="calculate-button">Calcular</button>
+            </div>
+
+            <div class="results-section">
+                <h2 class="results-title">Resultados</h2>
+
+                <div class="result-table">
+                    <div class="result-row">
+                        <span class="result-label">Valor da Entrada (30% do Bem)</span>
+                        <span class="result-value" id="entrada-display">R$ 0</span>
+                    </div>
+                    <div class="result-row">
+                        <span class="result-label">Juros Pagos no Financiamento</span>
+                        <span class="result-value" id="juros-display">R$ 0</span>
+                    </div>
+                    <div class="result-row">
+                        <span class="result-label">Taxa de Administração da Carta de Crédito</span>
+                        <span class="result-value" id="taxa-display">R$ 0</span>
+                    </div>
+                    <div class="result-row">
+                        <span class="result-label">Valor Total Pago no Financiamento</span>
+                        <span class="result-value" id="total-financiado-display">R$ 0</span>
+                    </div>
+                    <div class="result-row highlighted-row">
+                        <span class="result-label">Sua Economia</span>
+                        <span class="result-value economy-value" id="economia-value-display">R$ 0</span>
+                        <span class="economy-percentage" id="economia-percentage-display">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-section">
+                <h2 class="contact-title">Receba o Resultado da Simulação por Email e o Plano Estratégico de Lance</h2>
+                <div class="form-group">
+                    <input type="text" id="nome" placeholder="Nome">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="E-mail">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
